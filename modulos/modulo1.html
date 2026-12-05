@@ -304,7 +304,7 @@
 
         <article class="lesson-block" id="leccion7">
           <span class="lesson-meta">Lección 7</span>
-          <h3>Ejemplos cotidianos y resumen del módulo</h3>
+          <h3>Ejemplos cotidianos y resumen parcial</h3>
           <p class="muted">Los sistemas están en todas partes. Practicar con ejemplos te ayuda a reconocerlos rápidamente.</p>
           <div class="table-wrap mt-4">
             <table class="table">
@@ -345,9 +345,119 @@
             </table>
           </div>
           <div class="callout success mt-4">
-            <strong>Lo que ya sabes:</strong> puedes identificar un sistema, sus elementos, sus entradas/proceso/salida y reconocer que una computadora también es un sistema.
+            <strong>Hasta aquí:</strong> ya puedes identificar un sistema, sus elementos y su flujo entrada-proceso-salida.
           </div>
           <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion7">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion8">
+          <span class="lesson-meta">Lección 8</span>
+          <h3>Retroalimentación y control en los sistemas</h3>
+          <p class="muted">Muchos sistemas no solo producen una salida: también <strong>revisan</strong> esa salida para ajustarse. A esto se le llama <strong>retroalimentación</strong>.</p>
+          <div class="two-col mt-4">
+            <div>
+              <ul class="lesson-list">
+                <li><strong>Sensor o señal:</strong> detecta lo que está pasando.</li>
+                <li><strong>Comparación:</strong> se revisa si el resultado es el esperado.</li>
+                <li><strong>Ajuste:</strong> el sistema corrige su comportamiento.</li>
+              </ul>
+              <div class="example-box mt-4">
+                <h4>Ejemplo: aire acondicionado</h4>
+                <p class="muted small" style="margin:0;">Entrada: temperatura deseada. Proceso: enfriar/calentar. Salida: temperatura ambiente. <strong>Retroalimentación:</strong> el termostato mide la temperatura y apaga o enciende el equipo para mantenerla.</p>
+              </div>
+            </div>
+            <div class="diagram-wrap">
+              <p class="mini-diagram-title">Ciclo de retroalimentación</p>
+              <svg class="diagram" viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de ciclo de retroalimentación de un sistema">
+                <rect width="420" height="260" rx="16" fill="#FBFDFF"/>
+                <rect x="40" y="45" width="120" height="50" rx="10" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="100" y="75" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#103B70">Entrada</text>
+                <rect x="260" y="45" width="120" height="50" rx="10" fill="#FFF8DD" stroke="#F2DEA0"/>
+                <text x="320" y="75" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#A16207">Proceso</text>
+                <rect x="260" y="160" width="120" height="50" rx="10" fill="#EAFBFB" stroke="#9EDBDD"/>
+                <text x="320" y="190" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#0F7D83">Salida</text>
+                <rect x="40" y="160" width="120" height="50" rx="10" fill="#F5F3FF" stroke="#D8CCF5"/>
+                <text x="100" y="183" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#6D28D9">Revisión /</text>
+                <text x="100" y="197" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#6D28D9">Ajuste</text>
+                <path d="M160 70 L255 70" stroke="#7BA7D1" stroke-width="2.5" marker-end="url(#ar1)"/>
+                <path d="M320 95 L320 155" stroke="#7BA7D1" stroke-width="2.5" marker-end="url(#ar1)"/>
+                <path d="M260 185 L165 185" stroke="#7BA7D1" stroke-width="2.5" marker-end="url(#ar1)"/>
+                <path d="M100 160 L100 100" stroke="#18A6AE" stroke-width="2.5" marker-end="url(#ar2)"/>
+                <defs>
+                  <marker id="ar1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#7BA7D1"/></marker>
+                  <marker id="ar2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#18A6AE"/></marker>
+                </defs>
+              </svg>
+              <p class="figure-caption">La salida se revisa para mejorar o ajustar el proceso.</p>
+            </div>
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion8">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion9">
+          <span class="lesson-meta">Lección 9</span>
+          <h3>Pensamiento computacional: resolver paso a paso</h3>
+          <p class="muted">Para entender sistemas computacionales y crear páginas web, ayuda usar el <strong>pensamiento computacional</strong>: una forma de resolver problemas de manera ordenada.</p>
+          <div class="grid-2 mt-4">
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">4 habilidades clave</h4>
+              <ul class="lesson-list">
+                <li><strong>Descomponer:</strong> dividir un problema grande en partes pequeñas.</li>
+                <li><strong>Reconocer patrones:</strong> encontrar lo que se repite.</li>
+                <li><strong>Abstraer:</strong> quedarte con lo importante.</li>
+                <li><strong>Crear pasos (algoritmo):</strong> ordenar instrucciones claras.</li>
+              </ul>
+            </div>
+            <div class="diagram-wrap">
+              <p class="mini-diagram-title">De problema a solución</p>
+              <svg class="diagram" viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de pasos del pensamiento computacional">
+                <rect width="420" height="260" rx="16" fill="#FBFDFF"/>
+                <rect x="30" y="30" width="160" height="45" rx="10" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="110" y="58" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#103B70">1. Descomponer</text>
+                <rect x="230" y="30" width="160" height="45" rx="10" fill="#EAFBFB" stroke="#9EDBDD"/>
+                <text x="310" y="58" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#0F7D83">2. Patrones</text>
+                <rect x="30" y="110" width="160" height="45" rx="10" fill="#FFF8DD" stroke="#F2DEA0"/>
+                <text x="110" y="138" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#A16207">3. Abstraer</text>
+                <rect x="230" y="110" width="160" height="45" rx="10" fill="#F5F3FF" stroke="#D8CCF5"/>
+                <text x="310" y="138" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#6D28D9">4. Algoritmo</text>
+                <path d="M190 52 L225 52" stroke="#7BA7D1" stroke-width="2" marker-end="url(#ar1)"/>
+                <path d="M310 75 L310 105" stroke="#7BA7D1" stroke-width="2" marker-end="url(#ar1)"/>
+                <path d="M230 132 L195 132" stroke="#7BA7D1" stroke-width="2" marker-end="url(#ar1)"/>
+                <rect x="120" y="185" width="180" height="45" rx="10" fill="#ECFDF5" stroke="#BBF7D0"/>
+                <text x="210" y="212" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#166534">Solución clara</text>
+                <path d="M110 155 L150 182" stroke="#7BA7D1" stroke-width="2" marker-end="url(#ar1)"/>
+              </svg>
+              <p class="figure-caption">Este método te servirá para planear tu página web.</p>
+            </div>
+          </div>
+          <div class="callout mt-4">
+            <strong>Ejemplo:</strong> Para hacer una página web, descompones en partes (texto, imagen, botón), reconoces patrones (secciones), abstraes lo importante y creas pasos ordenados.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion9">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion10">
+          <span class="lesson-meta">Lección 10</span>
+          <h3>De los sistemas al desarrollo web: resumen final</h3>
+          <p class="muted">Ya tienes la base: entiendes qué es un sistema y cómo pensar paso a paso. Eso es exactamente lo que harás al crear una página web.</p>
+          <div class="table-wrap mt-4">
+            <table class="table">
+              <thead>
+                <tr><th>Idea del módulo 1</th><th>Cómo se usa en desarrollo web</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Un sistema tiene partes</td><td>Una web tiene HTML, CSS y JavaScript.</td></tr>
+                <tr><td>Entrada → proceso → salida</td><td>Usuario hace clic → JS procesa → la página muestra un resultado.</td></tr>
+                <tr><td>Las partes se relacionan</td><td>HTML, CSS y JS deben estar conectados correctamente.</td></tr>
+                <tr><td>Retroalimentación</td><td>Probar, ver errores y corregir mejora el resultado.</td></tr>
+                <tr><td>Pensamiento por pasos</td><td>Planear y construir la página por etapas.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout success mt-4">
+            <strong>¡Listo para el Módulo 2!</strong> Ya puedes ver una página web como un sistema: tiene componentes, procesa acciones y genera resultados.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion10">Marcar lección como completada</button>
         </article>
       </div>
     </section>
@@ -417,6 +527,46 @@
           <button class="option" onclick="checkAnswer(this, true, 'fb-m1a6', '¡Correcto! Sin software, el hardware no tiene instrucciones para saber qué hacer. Las partes necesitan trabajar juntas.')">No podría realizar tareas útiles, porque faltan las instrucciones que hacen funcionar al sistema</button>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m1a6', 'El internet es útil, pero el problema principal aquí es la falta de software.')">Solo dejaría de tener internet</button>
           <div id="fb-m1a6" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a7">
+          <div class="activity-meta"><span class="tag">Actividad 7</span><span class="score-pill">Retroalimentación</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">El termostato</h3>
+          <p class="muted">Un termostato apaga el aire acondicionado cuando la habitación ya está fría. Eso es un ejemplo de...</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a7', 'La entrada sería la temperatura deseada o la energía, no la acción de ajustar el funcionamiento.')">Entrada</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a7', '¡Correcto! Es retroalimentación: el sistema mide el resultado y se ajusta para cumplir su objetivo.')">Retroalimentación (control/ajuste)</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a7', 'La salida sería el aire frío o la temperatura lograda, no el mecanismo de ajuste.')">Salida</button>
+          <div id="fb-m1a7" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a8">
+          <div class="activity-meta"><span class="tag">Actividad 8</span><span class="score-pill">Clasificación</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">¿Natural o artificial?</h3>
+          <p class="muted">¿Cuál de estos es un sistema artificial (creado por personas)?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a8', 'Un ecosistema existe en la naturaleza; no fue creado por personas.')">Un ecosistema de bosque</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a8', '¡Correcto! Un semáforo fue diseñado por personas para controlar el tráfico.')">Un semáforo</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a8', 'El sistema solar es un sistema natural.')">El sistema solar</button>
+          <div id="fb-m1a8" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a9">
+          <div class="activity-meta"><span class="tag">Actividad 9</span><span class="score-pill">Pensamiento computacional</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Descomponer un problema</h3>
+          <p class="muted">Quieres hacer una página web para tu mascota. ¿Qué acción representa "descomponer"?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a9', '¡Correcto! Descomponer es dividir el problema en partes más pequeñas y manejables.')">Separarla en partes: título, foto, descripción, lista de cuidados y un botón</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a9', 'Eso sería hacer todo de golpe sin plan. Descomponer significa dividir en partes.')">Hacer todo al mismo tiempo sin planear</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a9', 'Ignorar el problema no ayuda. Descomponer implica organizar el trabajo en partes.')">Ignorar la estructura y escribir lo primero que se te ocurra</button>
+          <div id="fb-m1a9" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a10">
+          <div class="activity-meta"><span class="tag">Actividad 10</span><span class="score-pill">Integración</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Piensa como sistema</h3>
+          <p class="muted">En una página web, cuando el usuario hace clic en un botón y aparece un mensaje, ¿cuál es el "proceso"?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a10', 'El clic del usuario es la entrada (la acción que inicia).')">El clic del usuario</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a10', '¡Correcto! El código JavaScript procesa la acción y decide qué hacer.')">El código JavaScript que detecta el clic y genera la respuesta</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a10', 'El mensaje mostrado en pantalla es la salida (resultado).')">El mensaje que aparece en pantalla</button>
+          <div id="fb-m1a10" class="feedback hidden"></div>
         </div>
 
         <div class="lesson-nav">

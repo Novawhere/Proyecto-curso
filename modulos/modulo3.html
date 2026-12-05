@@ -305,19 +305,101 @@ boton.addEventListener('click', function () {
 
         <article class="lesson-block" id="leccion8">
           <span class="lesson-meta">Paso 8</span>
-          <h3>Mejora y entrega tu proyecto</h3>
-          <p class="muted">Haz una última revisión y mejora pequeños detalles. La meta es que tu página sea clara, funcional y tuya.</p>
-          <ul class="lesson-list">
-            <li>Revisa ortografía y textos.</li>
-            <li>Asegúrate de que los colores tengan buen contraste.</li>
-            <li>Prueba en una ventana pequeña (simula celular).</li>
-            <li>Confirma que tu interacción JS funciona.</li>
-            <li>Guarda todo y prepara tu carpeta para entrega.</li>
-          </ul>
-          <div class="callout success mt-4">
-            <strong>¡Listo!</strong> Si completaste los pasos anteriores, ya tienes una página web real hecha por ti.
+          <h3>Mejora la accesibilidad y calidad</h3>
+          <p class="muted">Una buena página no solo funciona: también es fácil de entender y usar para más personas.</p>
+          <div class="grid-2 mt-4">
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Accesibilidad básica</h4>
+              <ul class="lesson-list">
+                <li>Imágenes con <code class="inline">alt</code> descriptivo.</li>
+                <li>Texto legible (buen contraste y tamaño).</li>
+                <li>Botones con texto claro (no solo “clic aquí”).</li>
+                <li>Usa encabezados en orden (<code class="inline">h1</code>, <code class="inline">h2</code>).</li>
+              </ul>
+            </div>
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Calidad rápida</h4>
+              <ul class="lesson-list">
+                <li>Revisa ortografía y mayúsculas.</li>
+                <li>Prueba en ventana pequeña (modo celular).</li>
+                <li>Verifica enlaces e imágenes.</li>
+                <li>Elimina código que no uses.</li>
+              </ul>
+            </div>
           </div>
           <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion8">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion9">
+          <span class="lesson-meta">Paso 9</span>
+          <h3>Publica y comparte tu página</h3>
+          <p class="muted">Puedes compartir tu proyecto de forma simple (carpeta comprimida) o publicarlo en internet con GitHub Pages.</p>
+          <div class="grid-2 mt-4">
+            <div>
+              <p class="mini-title">Opción fácil (sin publicar en internet)</p>
+              <ul class="lesson-list">
+                <li>Comprime la carpeta de tu proyecto en .zip.</li>
+                <li>Compártela por correo o plataforma escolar.</li>
+                <li>Incluye una nota: “abrir index.html”.</li>
+              </ul>
+              <p class="mini-title mt-4">Opción web (GitHub Pages)</p>
+              <ol class="steps-mini">
+                <li><span>Sube tu proyecto a un repositorio en GitHub.</span></li>
+                <li><span>Activa Pages en la rama <code class="inline">main</code> (carpeta raíz).</span></li>
+                <li><span>Espera unos minutos y abre el enlace.</span></li>
+              </ol>
+            </div>
+            <div class="diagram-wrap">
+              <p class="mini-diagram-title">De tu carpeta a la web</p>
+              <svg class="diagram" viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de publicación de una web">
+                <rect width="420" height="260" rx="16" fill="#FBFDFF"/>
+                <rect x="30" y="95" width="100" height="70" rx="12" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="80" y="125" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#103B70">Tu carpeta</text>
+                <text x="80" y="142" text-anchor="middle" font-family="Inter,Arial" font-size="9" fill="#52627A">HTML/CSS/JS</text>
+                <rect x="160" y="95" width="100" height="70" rx="12" fill="#FFF8DD" stroke="#F2DEA0"/>
+                <text x="210" y="125" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#A16207">GitHub</text>
+                <text x="210" y="142" text-anchor="middle" font-family="Inter,Arial" font-size="9" fill="#52627A">repositorio</text>
+                <rect x="290" y="95" width="100" height="70" rx="12" fill="#ECFDF5" stroke="#BBF7D0"/>
+                <text x="340" y="125" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#166534">Enlace web</text>
+                <text x="340" y="142" text-anchor="middle" font-family="Inter,Arial" font-size="9" fill="#52627A">público</text>
+                <path d="M130 130 L155 130" stroke="#7BA7D1" stroke-width="2.5" marker-end="url(#ar1)"/>
+                <path d="M260 130 L285 130" stroke="#7BA7D1" stroke-width="2.5" marker-end="url(#ar1)"/>
+                <defs><marker id="ar1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#7BA7D1"/></marker></defs>
+              </svg>
+              <p class="figure-caption">Publicar es opcional, pero útil para mostrar tu trabajo.</p>
+            </div>
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion9">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion10">
+          <span class="lesson-meta">Paso 10</span>
+          <h3>Reflexión y próximos pasos</h3>
+          <p class="muted">Cerrar el proyecto también es parte del aprendizaje. Reconoce lo que lograste y define tu siguiente mejora.</p>
+          <div class="grid-2 mt-4">
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Preguntas de reflexión</h4>
+              <ul class="lesson-list">
+                <li>¿Qué parte me resultó más fácil: HTML, CSS o JS?</li>
+                <li>¿Qué error encontré y cómo lo resolví?</li>
+                <li>¿Qué mejoraría si tuviera más tiempo?</li>
+                <li>¿Cómo usé la idea de “sistema” en mi proyecto?</li>
+              </ul>
+            </div>
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Próximos pasos</h4>
+              <ul class="lesson-list">
+                <li>Agregar una segunda página y enlazarla.</li>
+                <li>Practicar más estilos con CSS.</li>
+                <li>Crear otra interacción con JavaScript.</li>
+                <li>Aprender más con los recursos recomendados del curso.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="callout success mt-4">
+            <strong>¡Proyecto completado!</strong> Construiste una solución web usando pensamiento de sistema: entrada, proceso y salida.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion10">Marcar paso como completado</button>
         </article>
       </div>
     </section>
@@ -357,6 +439,76 @@ boton.addEventListener('click', function () {
           <button class="option" onclick="checkAnswer(this, true, 'fb-m3a3', '¡Exacto! El proyecto debe ser claro, funcional y mostrar HTML, CSS y JS trabajando juntos.')">Una página sencilla, clara y funcional que use HTML, CSS y una interacción con JS</button>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m3a3', 'Muchos efectos no garantizan calidad. Es mejor una página simple que funcione bien.')">Una página con muchos efectos aunque no funcionen bien</button>
           <div id="fb-m3a3" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a4">
+          <div class="activity-meta"><span class="tag">Actividad 4</span><span class="score-pill">Archivos</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">El CSS no se aplica</h3>
+          <p class="muted">Tu HTML se ve, pero los estilos no. ¿Cuál es la causa más común?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a4', '¡Correcto! Un nombre o ruta mal escrita en el link hace que el navegador no encuentre el CSS.')">El nombre o la ruta del archivo CSS en el &lt;link&gt; no coincide</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a4', 'Falta de imágenes no bloquea la carga del CSS.')">No pusiste imágenes</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a4', 'El título no afecta la conexión con la hoja de estilos.')">El título de la página es corto</button>
+          <div id="fb-m3a4" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a5">
+          <div class="activity-meta"><span class="tag">Actividad 5</span><span class="score-pill">Accesibilidad</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Buena práctica</h3>
+          <p class="muted">¿Cuál es una buena práctica para hacer tu página más accesible?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a5', 'Texto muy pequeño dificulta la lectura.')">Usar texto muy pequeño y con poco contraste</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a5', '¡Correcto! El texto alternativo ayuda cuando la imagen no carga y a quienes usan lectores de pantalla.')">Agregar texto alternativo (alt) a las imágenes</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a5', 'Quitar encabezados hace la página menos clara y menos accesible.')">Quitar todos los encabezados</button>
+          <div id="fb-m3a5" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a6">
+          <div class="activity-meta"><span class="tag">Actividad 6</span><span class="score-pill">Cierre</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Pensamiento de sistema</h3>
+          <p class="muted">Si tu página no muestra el mensaje al hacer clic, ¿qué sería lo más útil hacer?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a6', '¡Correcto! Revisar entrada (clic), proceso (JS) y salida (mensaje) te ayuda a depurar como un sistema.')">Revisar paso a paso: el clic (entrada), el código JS (proceso) y el mensaje (salida)</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a6', 'Borrar todo sin revisar te hace perder el trabajo y no aprendes la causa.')">Borrar todo y empezar sin revisar</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a6', 'Cambiar colores no arregla una falla de lógica en JavaScript.')">Cambiar solo los colores</button>
+          <div id="fb-m3a6" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a7">
+          <div class="activity-meta"><span class="tag">Actividad 7</span><span class="score-pill">HTML</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Estructura correcta</h3>
+          <p class="muted">¿Dónde debes colocar el enlace a tu archivo <code class="inline">styles.css</code>?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a7', '¡Correcto! La etiqueta link va dentro de head para que los estilos carguen correctamente.')">Dentro de &lt;head&gt; con la etiqueta &lt;link&gt;</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a7', 'Puede funcionar en algunos casos, pero la práctica correcta es enlazar CSS en head.')">Dentro de un párrafo &lt;p&gt;</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a7', 'La etiqueta title es para el nombre de la pestaña, no para enlazar archivos CSS.')">Dentro de &lt;title&gt;</button>
+          <div id="fb-m3a7" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a8">
+          <div class="activity-meta"><span class="tag">Actividad 8</span><span class="score-pill">CSS</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Mejorar la lectura</h3>
+          <p class="muted">Tu texto se ve muy pegado a los bordes. ¿Qué ajuste de CSS ayuda más?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a8', 'Cambiar el color no soluciona el problema de espaciado.')">Cambiar color</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a8', '¡Correcto! Padding agrega espacio interno y mejora la legibilidad.')">Agregar padding</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a8', 'Quitar el texto no es una solución de diseño.')">Quitar el texto</button>
+          <div id="fb-m3a8" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a9">
+          <div class="activity-meta"><span class="tag">Actividad 9</span><span class="score-pill">JavaScript</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Evento correcto</h3>
+          <p class="muted">Quieres ejecutar una acción cuando la persona presiona un botón. ¿Qué evento es el más adecuado?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a9', '¡Correcto! El evento click detecta cuando se presiona el botón.')">click</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a9', 'copy se activa al copiar, no al presionar un botón.')">copy</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a9', 'scroll se activa al desplazarse por la página.')">scroll</button>
+          <div id="fb-m3a9" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m3-a10">
+          <div class="activity-meta"><span class="tag">Actividad 10</span><span class="score-pill">Proyecto final</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">¿Listo para entregar?</h3>
+          <p class="muted">¿Cuál combinación indica que tu proyecto final está bien preparado?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a10', 'Falta probar y revisar la calidad; solo tener archivos no garantiza que funcione.')">Tiene archivos pero no lo probé</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m3a10', '¡Correcto! Estructura, estilo, interacción, pruebas y revisión hacen un buen proyecto final.')">HTML completo, CSS aplicado, JS funcionando, y pruebas en el navegador</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m3a10', 'El diseño es importante, pero el proyecto también debe tener contenido y funcionamiento.')">Solo tiene colores bonitos</button>
+          <div id="fb-m3a10" class="feedback hidden"></div>
         </div>
       </div>
     </section>

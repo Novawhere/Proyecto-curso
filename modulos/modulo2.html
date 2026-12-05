@@ -279,6 +279,108 @@ boton.addEventListener('click', function () {
           </div>
           <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion7">Marcar lección como completada</button>
         </article>
+
+        <article class="lesson-block" id="leccion8">
+          <span class="lesson-meta">Lección 8</span>
+          <h3>El modelo de caja (Box Model) de CSS</h3>
+          <p class="muted">En CSS, cada elemento se comporta como una “caja”. Entender esto te ayuda a controlar espacios y tamaños.</p>
+          <div class="two-col mt-4">
+            <div class="diagram-wrap">
+              <p class="mini-diagram-title">Modelo de caja</p>
+              <svg class="diagram" viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama del modelo de caja CSS">
+                <rect width="420" height="260" rx="16" fill="#FBFDFF"/>
+                <rect x="35" y="30" width="350" height="200" rx="8" fill="#FEF3C7" stroke="#F59E0B"/>
+                <text x="210" y="52" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#B45309">Margin (margen externo)</text>
+                <rect x="70" y="65" width="280" height="140" rx="6" fill="#DCFCE7" stroke="#22C55E"/>
+                <text x="210" y="85" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#15803D">Border (borde)</text>
+                <rect x="105" y="98" width="210" height="88" rx="4" fill="#DBEAFE" stroke="#3B82F6"/>
+                <text x="210" y="118" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#1D4ED8">Padding (relleno interno)</text>
+                <rect x="140" y="130" width="140" height="42" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+                <text x="210" y="156" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#334155">Content (contenido)</text>
+              </svg>
+              <p class="figure-caption">Margin separa por fuera; padding separa por dentro.</p>
+            </div>
+            <div>
+              <ul class="lesson-list">
+                <li><strong>Content:</strong> el texto o imagen.</li>
+                <li><strong>Padding:</strong> espacio interno entre contenido y borde.</li>
+                <li><strong>Border:</strong> el borde de la caja.</li>
+                <li><strong>Margin:</strong> espacio externo entre cajas.</li>
+              </ul>
+              <pre class="code-block mt-4"><code>.tarjeta {
+  padding: 16px;
+  border: 2px solid #1769B2;
+  margin: 12px;
+}</code></pre>
+            </div>
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion8">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion9">
+          <span class="lesson-meta">Lección 9</span>
+          <h3>Cómo depurar errores (debugging básico)</h3>
+          <p class="muted">Los errores son normales. Depurar significa encontrar la causa y corregirla paso a paso.</p>
+          <div class="grid-2 mt-4">
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Método en 4 pasos</h4>
+              <ol class="steps-mini">
+                <li><span><strong>Observa</strong> qué falló (¿no se ve?, ¿no hace clic?, ¿se movió?).</span></li>
+                <li><span><strong>Ubica</strong> dónde: HTML, CSS o JS.</span></li>
+                <li><span><strong>Revisa</strong> nombres, comillas, llaves y rutas.</span></li>
+                <li><span><strong>Prueba</strong> de nuevo (un cambio a la vez).</span></li>
+              </ol>
+            </div>
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Errores frecuentes</h4>
+              <ul class="lesson-list">
+                <li>CSS no carga: nombre/ruta mal escrita.</li>
+                <li>JS no funciona: <code class="inline">id</code> no coincide.</li>
+                <li>Imagen no aparece: ruta incorrecta.</li>
+                <li>Etiqueta rota: falta cierre <code class="inline">&lt;/...&gt;</code>.</li>
+              </ul>
+              <div class="note mt-4"><strong>Tip:</strong> usa F12 (Herramientas de desarrollador) en el navegador para ver errores.</div>
+            </div>
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion9">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion10">
+          <span class="lesson-meta">Lección 10</span>
+          <h3>Tu mini-mapa de desarrollo web</h3>
+          <p class="muted">Resumen visual de lo aprendido: así se conectan las piezas cuando creas una página.</p>
+          <div class="diagram-wrap mt-4">
+            <svg class="diagram" viewBox="0 0 760 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa de desarrollo web con HTML CSS JS y navegador">
+              <rect width="760" height="240" rx="16" fill="#FBFDFF"/>
+              <rect x="40" y="80" width="150" height="80" rx="14" fill="#EAF4FF" stroke="#B9D7F2"/>
+              <text x="115" y="115" text-anchor="middle" font-family="Inter,Arial" font-size="14" font-weight="700" fill="#103B70">HTML</text>
+              <text x="115" y="136" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#52627A">Contenido</text>
+              <rect x="215" y="40" width="150" height="70" rx="14" fill="#EAFBFB" stroke="#9EDBDD"/>
+              <text x="290" y="72" text-anchor="middle" font-family="Inter,Arial" font-size="14" font-weight="700" fill="#0F7D83">CSS</text>
+              <text x="290" y="92" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#52627A">Estilo</text>
+              <rect x="215" y="140" width="150" height="70" rx="14" fill="#FFF8DD" stroke="#F2DEA0"/>
+              <text x="290" y="172" text-anchor="middle" font-family="Inter,Arial" font-size="14" font-weight="700" fill="#A16207">JavaScript</text>
+              <text x="290" y="192" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#52627A">Interacción</text>
+              <rect x="420" y="80" width="130" height="80" rx="14" fill="#F5F3FF" stroke="#D8CCF5"/>
+              <text x="485" y="115" text-anchor="middle" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#6D28D9">Navegador</text>
+              <text x="485" y="136" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#52627A">interpreta</text>
+              <rect x="590" y="80" width="130" height="80" rx="14" fill="#ECFDF5" stroke="#BBF7D0"/>
+              <text x="655" y="115" text-anchor="middle" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#166534">Página web</text>
+              <text x="655" y="136" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#52627A">resultado</text>
+              <path d="M190 110 L215 85" stroke="#7BA7D1" stroke-width="2"/>
+              <path d="M190 130 L215 165" stroke="#7BA7D1" stroke-width="2"/>
+              <path d="M365 85 L420 105" stroke="#7BA7D1" stroke-width="2"/>
+              <path d="M365 165 L420 135" stroke="#7BA7D1" stroke-width="2"/>
+              <path d="M550 120 L585 120" stroke="#7BA7D1" stroke-width="2.5" marker-end="url(#ar1)"/>
+              <defs><marker id="ar1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#7BA7D1"/></marker></defs>
+            </svg>
+            <p class="figure-caption">Con esto ya puedes construir tu primer proyecto en el Módulo 3.</p>
+          </div>
+          <div class="callout success mt-4">
+            <strong>Resumen:</strong> ya conoces la estructura (HTML), el estilo (CSS), la interacción (JS), la organización de archivos y cómo depurar errores básicos.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion10">Marcar lección como completada</button>
+        </article>
       </div>
     </section>
 
@@ -347,6 +449,46 @@ boton.addEventListener('click', function () {
           <button class="option" onclick="checkAnswer(this, false, 'fb-m2a6', 'HTML sí puede trabajar con CSS; de hecho, se complementan.')">HTML no permite usar CSS</button>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m2a6', 'No necesitas internet para que un archivo CSS local funcione.')">Porque falta internet obligatoriamente</button>
           <div id="fb-m2a6" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a7">
+          <div class="activity-meta"><span class="tag">Actividad 7</span><span class="score-pill">Box Model</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Espacio interno o externo</h3>
+          <p class="muted">Quieres separar un texto del borde de su caja por dentro. ¿Qué propiedad de CSS usas?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a7', '¡Correcto! Padding crea espacio interno entre el contenido y el borde.')">padding</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a7', 'Margin crea espacio externo, fuera del borde.')">margin</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a7', 'Color cambia el color del texto, no el espaciado.')">color</button>
+          <div id="fb-m2a7" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a8">
+          <div class="activity-meta"><span class="tag">Actividad 8</span><span class="score-pill">HTML</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Etiqueta correcta</h3>
+          <p class="muted">¿Qué etiqueta HTML usarías para crear una lista con viñetas?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a8', '<p> es para párrafos, no para listas.')">&lt;p&gt;</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a8', '¡Correcto! <ul> crea una lista con viñetas y <li> define cada elemento.')">&lt;ul&gt; con &lt;li&gt;</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a8', '<h1> es para títulos, no para listas.')">&lt;h1&gt;</button>
+          <div id="fb-m2a8" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a9">
+          <div class="activity-meta"><span class="tag">Actividad 9</span><span class="score-pill">Depuración</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">El botón no responde</h3>
+          <p class="muted">Tu botón se ve bien, pero al hacer clic no muestra el mensaje. ¿Cuál es la causa más probable?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a9', 'El color del botón es un tema de CSS y no afecta la lógica del clic.')">El botón tiene un color incorrecto</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a9', '¡Correcto! Si el id no coincide o el JS no está enlazado, el evento no se conecta al botón.')">El id en HTML no coincide con el que busca JavaScript</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a9', 'Falta de imágenes no impide que funcione un botón con JS.')">Falta una imagen en la página</button>
+          <div id="fb-m2a9" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a10">
+          <div class="activity-meta"><span class="tag">Actividad 10</span><span class="score-pill">Integración</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Combinando todo</h3>
+          <p class="muted">Quieres una tarjeta con título, texto, color de fondo y un botón que oculte la tarjeta. ¿Qué necesitas?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a10', 'Solo HTML no bastaría para el estilo ni la interacción de ocultar.')">Solo HTML</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a10', 'HTML y CSS cubren estructura y estilo, pero ocultar al hacer clic requiere JS.')">Solo HTML y CSS</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a10', '¡Correcto! HTML para la estructura, CSS para el diseño y JavaScript para la interacción.')">HTML, CSS y JavaScript</button>
+          <div id="fb-m2a10" class="feedback hidden"></div>
         </div>
 
         <div class="lesson-nav">

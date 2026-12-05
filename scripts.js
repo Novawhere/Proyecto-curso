@@ -25,9 +25,9 @@ const PROGRESS_KEY = 'curso-web-progreso-v1';
 
 function getDefaultProgress() {
   return {
-    modulo1: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false },
-    modulo2: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false },
-    modulo3: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false, leccion8: false }
+    modulo1: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false, leccion8: false, leccion9: false, leccion10: false },
+    modulo2: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false, leccion8: false, leccion9: false, leccion10: false },
+    modulo3: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false, leccion8: false, leccion9: false, leccion10: false }
   };
 }
 
