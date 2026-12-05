@@ -39,7 +39,7 @@
       <div class="max-w-5xl mx-auto px-4">
         <span class="hero-badge">Módulo 1</span>
         <h1>¿Qué es un <span class="accent">sistema</span>?</h1>
-        <p>Antes de hablar de computadoras y páginas web, vamos a entender una idea clave: qué es un sistema. Lo verás con ejemplos cotidianos y actividades sencillas.</p>
+        <p>Antes de hablar de computadoras y páginas web, vamos a entender una idea clave: qué es un sistema. Lo verás con ejemplos cotidianos, diagramas y actividades interactivas.</p>
         <div class="hero-actions">
           <a class="btn-outline" href="../index.html">← Volver al inicio</a>
           <a class="btn-primary" href="modulo2.html">Siguiente: Módulo 2 →</a>
@@ -52,7 +52,7 @@
         <div style="display:flex; justify-content:space-between; gap:1rem; align-items:end; flex-wrap:wrap; margin-bottom:1.5rem;">
           <div>
             <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Lecciones del módulo</h2>
-            <p class="muted" style="margin:0;">Completa cada lección y marca tu avance.</p>
+            <p class="muted" style="margin:0;">Lee la teoría, observa los ejemplos y marca tu avance.</p>
           </div>
           <div style="min-width:220px;" data-progress-module="modulo1">
             <div class="progress-container" aria-label="Progreso del módulo 1"><div class="progress-bar"></div></div>
@@ -61,10 +61,51 @@
         </div>
 
         <article class="lesson-block" id="leccion1">
-          <span class="lesson-meta">Lección 1</span>
-          <h3>Concepto de sistema</h3>
-          <p class="muted">Un <strong>sistema</strong> es un conjunto de elementos relacionados que trabajan juntos para cumplir una función u objetivo.</p>
-          <p class="muted">Por ejemplo, una bicicleta es un sistema: tiene llantas, pedales, cadena y frenos. Cada parte cumple una función y, juntas, permiten transportarte.</p>
+          <div class="lesson-top">
+            <div>
+              <span class="lesson-meta">Lección 1</span>
+              <h3>Concepto de sistema</h3>
+            </div>
+            <span class="tag">Base conceptual</span>
+          </div>
+          <div class="two-col">
+            <div>
+              <p class="muted">Un <strong>sistema</strong> es un conjunto de elementos relacionados que trabajan juntos para cumplir una función u objetivo.</p>
+              <p class="muted">La palabra clave es <strong>relacionados</strong>: no basta con tener varias piezas; esas piezas deben interactuar y tener un propósito común.</p>
+              <div class="example-box mt-4">
+                <h4>Ejemplo cotidiano: una bicicleta</h4>
+                <ul class="lesson-list" style="margin-bottom:0;">
+                  <li><strong>Elementos:</strong> llantas, pedales, cadena, frenos, manubrio.</li>
+                  <li><strong>Relación:</strong> los pedales mueven la cadena, la cadena mueve la llanta.</li>
+                  <li><strong>Objetivo:</strong> permitir que una persona se transporte.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="diagram-wrap">
+              <p class="mini-diagram-title">Un sistema trabaja en conjunto</p>
+              <svg class="diagram" viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de un sistema con elementos conectados hacia un objetivo">
+                <rect width="420" height="260" rx="16" fill="#FBFDFF"/>
+                <circle cx="210" cy="130" r="44" fill="#1769B2" opacity="0.12" stroke="#1769B2"/>
+                <text x="210" y="126" text-anchor="middle" font-family="Inter,Arial" font-size="12" font-weight="700" fill="#103B70">OBJETIVO</text>
+                <text x="210" y="144" text-anchor="middle" font-family="Inter,Arial" font-size="10" fill="#52627A">común</text>
+                <rect x="30" y="40" width="95" height="42" rx="10" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="77" y="66" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#103B70">Elemento 1</text>
+                <rect x="295" y="40" width="95" height="42" rx="10" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="342" y="66" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#103B70">Elemento 2</text>
+                <rect x="30" y="178" width="95" height="42" rx="10" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="77" y="204" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#103B70">Elemento 3</text>
+                <rect x="295" y="178" width="95" height="42" rx="10" fill="#EAF4FF" stroke="#B9D7F2"/>
+                <text x="342" y="204" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#103B70">Elemento 4</text>
+                <line x1="125" y1="72" x2="175" y2="105" stroke="#7BA7D1" stroke-width="2"/>
+                <line x1="295" y1="72" x2="245" y2="105" stroke="#7BA7D1" stroke-width="2"/>
+                <line x1="125" y1="188" x2="175" y2="155" stroke="#7BA7D1" stroke-width="2"/>
+                <line x1="295" y1="188" x2="245" y2="155" stroke="#7BA7D1" stroke-width="2"/>
+                <line x1="125" y1="61" x2="295" y2="61" stroke="#D7E5F5" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <line x1="77" y1="82" x2="77" y2="178" stroke="#D7E5F5" stroke-width="1.5" stroke-dasharray="5 4"/>
+              </svg>
+              <p class="figure-caption">Las partes se conectan y colaboran para lograr un resultado.</p>
+            </div>
+          </div>
           <div class="callout mt-4">
             <strong>Idea clave:</strong> Un sistema no es solo un objeto suelto; son varias partes conectadas con un propósito.
           </div>
@@ -74,25 +115,83 @@
         <article class="lesson-block" id="leccion2">
           <span class="lesson-meta">Lección 2</span>
           <h3>Elementos que componen un sistema</h3>
-          <p class="muted">Los <strong>elementos</strong> son las partes que forman el sistema. Pueden ser objetos, personas, piezas o componentes.</p>
-          <p class="muted">En una mochila escolar, los elementos pueden ser: cuadernos, lápices, libros y el propio bolso. En una computadora, pueden ser teclado, pantalla, mouse y sus componentes internos.</p>
-          <ul class="lesson-list">
+          <p class="muted">Los <strong>elementos</strong> son las partes que forman el sistema. Pueden ser objetos, personas, piezas, datos o componentes digitales.</p>
+          <div class="table-wrap mt-4">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Sistema</th>
+                  <th>Elementos</th>
+                  <th>¿Para qué trabajan?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mochila escolar</td>
+                  <td>Cuadernos, lápices, libros, cierre, correas</td>
+                  <td>Transportar y organizar útiles escolares</td>
+                </tr>
+                <tr>
+                  <td>Cocina</td>
+                  <td>Estufa, utensilios, ingredientes, persona que cocina</td>
+                  <td>Preparar alimentos</td>
+                </tr>
+                <tr>
+                  <td>Computadora</td>
+                  <td>Teclado, pantalla, mouse, batería, programas</td>
+                  <td>Procesar información y ejecutar tareas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="lesson-list mt-4">
             <li>Los elementos son las partes del sistema.</li>
             <li>Cada elemento cumple un rol.</li>
-            <li>Sin elementos, no hay sistema.</li>
+            <li>Si falta un elemento importante, el sistema puede funcionar mal o no funcionar.</li>
           </ul>
           <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion2">Marcar lección como completada</button>
         </article>
 
         <article class="lesson-block" id="leccion3">
           <span class="lesson-meta">Lección 3</span>
-          <h3>Entradas, procesos y resultados</h3>
-          <p class="muted">Los sistemas funcionan porque algo entra, algo sucede y algo sale.</p>
-          <div class="grid-3 mt-4">
-            <div class="callout"><strong>Entradas</strong><br><span class="small">Lo que recibe el sistema. Ejemplo: ingredientes para cocinar.</span></div>
-            <div class="callout"><strong>Proceso</strong><br><span class="small">Lo que el sistema hace. Ejemplo: mezclar y cocinar.</span></div>
-            <div class="callout"><strong>Resultado</strong><br><span class="small">Lo que obtiene el sistema. Ejemplo: un pastel listo.</span></div>
+          <h3>Entradas, procesos y salidas</h3>
+          <p class="muted">Muchos sistemas se pueden entender con un modelo muy útil: <strong>entrada → proceso → salida</strong>.</p>
+          <div class="diagram-wrap mt-4">
+            <svg class="diagram" viewBox="0 0 760 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de entrada proceso salida">
+              <rect width="760" height="180" rx="16" fill="#FBFDFF"/>
+              <rect x="40" y="50" width="180" height="80" rx="16" fill="#EAF4FF" stroke="#B9D7F2"/>
+              <text x="130" y="82" text-anchor="middle" font-family="Inter,Arial" font-size="16" font-weight="700" fill="#103B70">Entrada</text>
+              <text x="130" y="104" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#52627A">Lo que recibe el sistema</text>
+              <rect x="290" y="40" width="180" height="100" rx="16" fill="#FFF8DD" stroke="#F2DEA0"/>
+              <text x="380" y="82" text-anchor="middle" font-family="Inter,Arial" font-size="16" font-weight="700" fill="#A16207">Proceso</text>
+              <text x="380" y="104" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#52627A">Lo que hace / transforma</text>
+              <text x="380" y="122" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#52627A">con las entradas</text>
+              <rect x="540" y="50" width="180" height="80" rx="16" fill="#EAFBFB" stroke="#9EDBDD"/>
+              <text x="630" y="82" text-anchor="middle" font-family="Inter,Arial" font-size="16" font-weight="700" fill="#0F7D83">Salida</text>
+              <text x="630" y="104" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#52627A">El resultado obtenido</text>
+              <path d="M225 90 L285 90" stroke="#7BA7D1" stroke-width="3" marker-end="url(#arrow)"/>
+              <path d="M475 90 L535 90" stroke="#7BA7D1" stroke-width="3" marker-end="url(#arrow)"/>
+              <defs>
+                <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                  <path d="M0,0 L9,3 L0,6 Z" fill="#7BA7D1" />
+                </marker>
+              </defs>
+            </svg>
+            <p class="figure-caption">Este modelo te ayuda a analizar casi cualquier sistema.</p>
           </div>
+          <div class="grid-3 mt-4">
+            <div class="callout"><strong>Entrada</strong><br><span class="small">Lo que entra. Ejemplo: ingredientes, datos, energía, instrucciones.</span></div>
+            <div class="callout"><strong>Proceso</strong><br><span class="small">La acción o transformación. Ejemplo: mezclar, calcular, calentar, ordenar.</span></div>
+            <div class="callout"><strong>Salida</strong><br><span class="small">El resultado. Ejemplo: un pastel, un reporte, un mensaje, café listo.</span></div>
+          </div>
+          <details class="fold">
+            <summary>Ver más ejemplos</summary>
+            <ul class="lesson-list" style="margin-top:.75rem;">
+              <li><strong>Licuadora:</strong> fruta + electricidad (entrada) → licuar (proceso) → licuado (salida).</li>
+              <li><strong>Cajero automático:</strong> tarjeta + NIP + monto (entrada) → verificar y contar dinero (proceso) → efectivo/recibo (salida).</li>
+              <li><strong>Semáforo:</strong> energía + temporización (entrada) → cambiar luces (proceso) → control del tráfico (salida).</li>
+            </ul>
+          </details>
           <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion3">Marcar lección como completada</button>
         </article>
 
@@ -100,21 +199,155 @@
           <span class="lesson-meta">Lección 4</span>
           <h3>Relación entre los elementos</h3>
           <p class="muted">Lo más importante de un sistema es que sus elementos <strong>se relacionan</strong>. Si las partes no interactúan, no funcionan como un sistema.</p>
-          <p class="muted">En un semáforo, las luces, el temporizador y la electricidad deben trabajar coordinados. Si una parte falla, el resultado cambia.</p>
+          <div class="two-col mt-4">
+            <div>
+              <p class="muted">En un semáforo, las luces, el temporizador y la electricidad deben trabajar coordinados. Si una parte falla, el resultado cambia.</p>
+              <div class="callout warning mt-4">
+                <strong>¿Qué pasa si una parte falla?</strong><br>
+                <span class="small">Si el temporizador de un semáforo falla, las luces pueden no cambiar a tiempo y el sistema deja de cumplir su objetivo: organizar el tráfico de forma segura.</span>
+              </div>
+              <p class="muted mt-4">Por eso, al analizar un sistema conviene preguntar:</p>
+              <ul class="lesson-list">
+                <li>¿Qué partes lo forman?</li>
+                <li>¿Cómo se conectan entre sí?</li>
+                <li>¿Qué pasa si una parte falta o falla?</li>
+              </ul>
+            </div>
+            <div class="card-soft">
+              <p class="mini-title">Ejemplo de relación</p>
+              <p class="muted small" style="margin-top:0;">En una cafetería:</p>
+              <ul class="lesson-list">
+                <li>El botón enciende el calentador.</li>
+                <li>El calentador calienta el agua.</li>
+                <li>El agua caliente pasa por el café molido.</li>
+                <li>La jarra recibe la bebida final.</li>
+              </ul>
+              <p class="muted small" style="margin-bottom:0;"><strong>Resultado:</strong> cada parte depende de otra para lograr el objetivo.</p>
+            </div>
+          </div>
           <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion4">Marcar lección como completada</button>
         </article>
 
         <article class="lesson-block" id="leccion5">
           <span class="lesson-meta">Lección 5</span>
-          <h3>Ejemplos cotidianos de sistemas</h3>
-          <p class="muted">Los sistemas están en todas partes:</p>
-          <ul class="lesson-list">
-            <li><strong>Sistema de riego:</strong> agua (entrada), tuberías y aspersores (proceso), plantas regadas (resultado).</li>
-            <li><strong>Reproductor de música:</strong> canción seleccionada (entrada), reproducción (proceso), sonido (resultado).</li>
-            <li><strong>Cafetera:</strong> agua y café (entrada), calentado/filtrado (proceso), café listo (resultado).</li>
-          </ul>
-          <p class="muted mt-4">Al terminar este módulo, ya puedes reconocer un sistema en tu vida diaria.</p>
+          <h3>Tipos de sistemas (una mirada sencilla)</h3>
+          <p class="muted">Existen muchos tipos de sistemas. Para este curso, basta con conocer una clasificación simple:</p>
+          <div class="grid-2 mt-4">
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Sistemas naturales</h4>
+              <p class="muted small">Existen en la naturaleza, sin que una persona los construya.</p>
+              <ul class="lesson-list">
+                <li>El cuerpo humano (órganos que trabajan juntos).</li>
+                <li>Un ecosistema (animales, plantas, agua, clima).</li>
+                <li>El sistema solar.</li>
+              </ul>
+            </div>
+            <div class="card-soft">
+              <h4 style="margin-top:0; color:var(--navy);">Sistemas artificiales</h4>
+              <p class="muted small">Son creados por personas para cumplir un objetivo.</p>
+              <ul class="lesson-list">
+                <li>Una bicicleta.</li>
+                <li>Un reloj.</li>
+                <li>Una computadora.</li>
+                <li>Una página web (¡la que construirás!).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="note mt-4">
+            <strong>Nota:</strong> También se puede hablar de sistemas abiertos y cerrados, pero por ahora lo importante es reconocer que un sistema tiene partes, relaciones y un objetivo.
+          </div>
           <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion5">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion6">
+          <span class="lesson-meta">Lección 6</span>
+          <h3>¿Qué es un sistema computacional?</h3>
+          <p class="muted">Una <strong>computadora</strong> también es un sistema: el <strong>sistema computacional</strong>. Recibe datos, los procesa y produce resultados.</p>
+          <div class="two-col mt-4">
+            <div>
+              <p class="muted">Sus componentes principales se pueden agrupar así:</p>
+              <ul class="lesson-list">
+                <li><strong>Hardware:</strong> las partes físicas (teclado, pantalla, mouse, memoria, procesador).</li>
+                <li><strong>Software:</strong> los programas e instrucciones (sistema operativo, navegador, apps).</li>
+                <li><strong>Datos:</strong> la información que se usa (texto, números, imágenes, videos).</li>
+                <li><strong>Usuario:</strong> la persona que interactúa con el sistema.</li>
+              </ul>
+              <div class="callout mt-4">
+                <strong>Conexión con la web:</strong> cuando abres una página web, tu computadora (sistema computacional) usa un navegador (software) para mostrar contenido (datos).
+              </div>
+            </div>
+            <div class="diagram-wrap">
+              <p class="mini-diagram-title">Sistema computacional</p>
+              <svg class="diagram" viewBox="0 0 420 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de componentes de un sistema computacional">
+                <rect width="420" height="280" rx="16" fill="#FBFDFF"/>
+                <rect x="110" y="90" width="200" height="100" rx="18" fill="#EAF4FF" stroke="#1769B2" stroke-width="2"/>
+                <text x="210" y="132" text-anchor="middle" font-family="Inter,Arial" font-size="14" font-weight="700" fill="#103B70">Sistema</text>
+                <text x="210" y="152" text-anchor="middle" font-family="Inter,Arial" font-size="14" font-weight="700" fill="#103B70">computacional</text>
+                <rect x="20" y="25" width="110" height="44" rx="10" fill="#FFF8DD" stroke="#F2DEA0"/>
+                <text x="75" y="52" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#A16207">Hardware</text>
+                <rect x="290" y="25" width="110" height="44" rx="10" fill="#EAFBFB" stroke="#9EDBDD"/>
+                <text x="345" y="52" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#0F7D83">Software</text>
+                <rect x="20" y="210" width="110" height="44" rx="10" fill="#F5F3FF" stroke="#D8CCF5"/>
+                <text x="75" y="237" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#6D28D9">Datos</text>
+                <rect x="290" y="210" width="110" height="44" rx="10" fill="#FEECEC" stroke="#F7CACA"/>
+                <text x="345" y="237" text-anchor="middle" font-family="Inter,Arial" font-size="11" font-weight="700" fill="#B91C1C">Usuario</text>
+                <line x1="120" y1="69" x2="155" y2="95" stroke="#9CB6D1" stroke-width="2"/>
+                <line x1="300" y1="69" x2="265" y2="95" stroke="#9CB6D1" stroke-width="2"/>
+                <line x1="120" y1="210" x2="155" y2="185" stroke="#9CB6D1" stroke-width="2"/>
+                <line x1="300" y1="210" x2="265" y2="185" stroke="#9CB6D1" stroke-width="2"/>
+              </svg>
+              <p class="figure-caption">Todos los componentes trabajan juntos para cumplir tareas.</p>
+            </div>
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion6">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion7">
+          <span class="lesson-meta">Lección 7</span>
+          <h3>Ejemplos cotidianos y resumen del módulo</h3>
+          <p class="muted">Los sistemas están en todas partes. Practicar con ejemplos te ayuda a reconocerlos rápidamente.</p>
+          <div class="table-wrap mt-4">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Sistema</th>
+                  <th>Entrada</th>
+                  <th>Proceso</th>
+                  <th>Salida</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Microondas</td>
+                  <td>Comida + tiempo</td>
+                  <td>Calentar con energía</td>
+                  <td>Comida caliente</td>
+                </tr>
+                <tr>
+                  <td>Reproductor de música</td>
+                  <td>Canción seleccionada</td>
+                  <td>Decodificar y reproducir</td>
+                  <td>Sonido</td>
+                </tr>
+                <tr>
+                  <td>Lavadora</td>
+                  <td>Ropa + agua + jabón</td>
+                  <td>Lavar, enjuagar, exprimir</td>
+                  <td>Ropa limpia</td>
+                </tr>
+                <tr>
+                  <td>Navegador web</td>
+                  <td>Dirección URL / clic</td>
+                  <td>Solicitar y mostrar página</td>
+                  <td>Página web en pantalla</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout success mt-4">
+            <strong>Lo que ya sabes:</strong> puedes identificar un sistema, sus elementos, sus entradas/proceso/salida y reconocer que una computadora también es un sistema.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo1" data-complete-lesson="leccion7">Marcar lección como completada</button>
         </article>
       </div>
     </section>
@@ -122,22 +355,24 @@
     <section class="section-pad">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-8">
-          <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Actividad interactiva</h2>
-          <p class="muted" style="margin:0;">Identifica la parte correcta del sistema. Recibirás retroalimentación inmediata.</p>
+          <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Actividades interactivas</h2>
+          <p class="muted" style="margin:0;">Pon a prueba lo aprendido. Recibirás retroalimentación inmediata.</p>
         </div>
 
         <div class="activity-card" data-activity-id="m1-a1">
-          <h3 style="margin-top:0; color:var(--navy);">Ejercicio 1: ¿Qué parte del sistema es?</h3>
+          <div class="activity-meta"><span class="tag">Actividad 1</span><span class="score-pill">Concepto</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">¿Qué parte del sistema es?</h3>
           <p class="muted">En una cafetera, el agua y el café molido son...</p>
           <button class="option" onclick="checkAnswer(this, true, 'fb-m1a1', '¡Correcto! El agua y el café molido son entradas porque entran al sistema para ser procesados.')">Entradas</button>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m1a1', 'No exactamente. El proceso sería la acción de calentar y filtrar; aquí estamos hablando de lo que entra al sistema.')">Proceso</button>
-          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a1', 'Casi, pero no. El resultado sería la bebida lista; el agua y el café molido son lo que entra.')">Resultado</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a1', 'Casi, pero no. El resultado sería la bebida lista; el agua y el café molido son lo que entra.')">Salida</button>
           <div id="fb-m1a1" class="feedback hidden"></div>
         </div>
 
         <div class="activity-card" data-activity-id="m1-a2">
-          <h3 style="margin-top:0; color:var(--navy);">Ejercicio 2: Identifica el resultado</h3>
-          <p class="muted">En un sistema de semáforo, ¿cuál es un resultado del sistema?</p>
+          <div class="activity-meta"><span class="tag">Actividad 2</span><span class="score-pill">Análisis</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Identifica el resultado</h3>
+          <p class="muted">En un sistema de semáforo, ¿cuál es un resultado (salida) del sistema?</p>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m1a2', 'La electricidad es una entrada o recurso necesario, no el resultado final para las personas.')">La electricidad</button>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m1a2', 'El temporizador es un elemento que participa en el proceso, no el resultado.')">El temporizador</button>
           <button class="option" onclick="checkAnswer(this, true, 'fb-m1a2', '¡Correcto! El control del tráfico (cuándo parar o avanzar) es el resultado que busca el sistema.')">Organizar cuándo los vehículos avanzan o se detienen</button>
@@ -145,12 +380,43 @@
         </div>
 
         <div class="activity-card" data-activity-id="m1-a3">
-          <h3 style="margin-top:0; color:var(--navy);">Ejercicio 3: ¿Es un sistema?</h3>
-          <p class="muted">¿Cuál opción describe mejor un sistema?</p>
-          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a3', 'Una piedra sola no tiene elementos relacionados trabajando por un objetivo común como sistema organizado.')">Una piedra sola en el suelo</button>
+          <div class="activity-meta"><span class="tag">Actividad 3</span><span class="score-pill">Concepto</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">¿Cuál describe mejor un sistema?</h3>
+          <p class="muted">Elige la opción que mejor representa un sistema.</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a3', 'Una piedra sola no tiene elementos relacionados trabajando por un objetivo común.')">Una piedra sola en el suelo</button>
           <button class="option" onclick="checkAnswer(this, true, 'fb-m1a3', '¡Muy bien! Una bicicleta tiene partes relacionadas que trabajan juntas para permitir el movimiento.')">Una bicicleta con partes que trabajan juntas para moverse</button>
           <button class="option" onclick="checkAnswer(this, false, 'fb-m1a3', 'Un número escrito no es un sistema por sí mismo; no tiene elementos interactuando para cumplir una función.')">Un número escrito en una hoja</button>
           <div id="fb-m1a3" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a4">
+          <div class="activity-meta"><span class="tag">Actividad 4</span><span class="score-pill">Entrada/Proceso/Salida</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Analiza un microondas</h3>
+          <p class="muted">Cuando usas un microondas, presionar los botones para elegir el tiempo es parte de...</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a4', '¡Correcto! El tiempo y la instrucción que das son entradas para que el sistema sepa qué hacer.')">La entrada (instrucción/datos)</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a4', 'El proceso sería el calentamiento interno que realiza el microondas.')">El proceso</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a4', 'La salida sería la comida caliente lista para comer.')">La salida</button>
+          <div id="fb-m1a4" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a5">
+          <div class="activity-meta"><span class="tag">Actividad 5</span><span class="score-pill">Sistema computacional</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">Hardware o software</h3>
+          <p class="muted">El navegador web (como Chrome o Firefox) es un ejemplo de...</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a5', 'El hardware son las partes físicas. El navegador es un programa, no algo físico.')">Hardware</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a5', '¡Correcto! El navegador es software: un programa que te permite acceder a páginas web.')">Software</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a5', 'Los datos son la información (texto, imágenes, videos). El navegador es el programa que los muestra.')">Datos</button>
+          <div id="fb-m1a5" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m1-a6">
+          <div class="activity-meta"><span class="tag">Actividad 6</span><span class="score-pill">Aplicación</span></div>
+          <h3 style="margin-top:0; color:var(--navy);">¿Qué pasa si falta una parte?</h3>
+          <p class="muted">Si una computadora no tiene software (programas), ¿qué ocurriría?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a6', 'Aunque el hardware esté completo, sin software no hay instrucciones para realizar tareas útiles.')">Funcionaría igual, porque lo importante es el hardware</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m1a6', '¡Correcto! Sin software, el hardware no tiene instrucciones para saber qué hacer. Las partes necesitan trabajar juntas.')">No podría realizar tareas útiles, porque faltan las instrucciones que hacen funcionar al sistema</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m1a6', 'El internet es útil, pero el problema principal aquí es la falta de software.')">Solo dejaría de tener internet</button>
+          <div id="fb-m1a6" class="feedback hidden"></div>
         </div>
 
         <div class="lesson-nav">

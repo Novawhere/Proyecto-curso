@@ -25,9 +25,9 @@ const PROGRESS_KEY = 'curso-web-progreso-v1';
 
 function getDefaultProgress() {
   return {
-    modulo1: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false },
-    modulo2: { leccion1: false, leccion2: false, leccion3: false, leccion4: false },
-    modulo3: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false }
+    modulo1: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false },
+    modulo2: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false },
+    modulo3: { leccion1: false, leccion2: false, leccion3: false, leccion4: false, leccion5: false, leccion6: false, leccion7: false, leccion8: false }
   };
 }
 
@@ -42,6 +42,10 @@ function loadProgress() {
       if (parsed[k] && typeof parsed[k] === 'object') {
         base[k] = { ...base[k], ...parsed[k] };
       }
+    });
+    // preserve extra top-level keys (e.g., activities, checklist meta)
+    Object.keys(parsed).forEach(k => {
+      if (!(k in base)) base[k] = parsed[k];
     });
     return base;
   } catch (e) {
