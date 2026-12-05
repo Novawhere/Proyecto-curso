@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De cero a tu primera página web</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Inicio">
+        <span>De cero a tu primera página web</span>
+      </a>
+      <button class="btn-nav toggle-nav" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav id="main-nav" class="nav-links" aria-label="Navegación principal">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="modulos/modulo1.html">Módulo 1</a>
+        <a href="modulos/modulo2.html">Módulo 2</a>
+        <a href="modulos/modulo3.html">Módulo 3</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero animate-fade-in">
+      <div class="max-w-5xl mx-auto px-4">
+        <span class="hero-badge">Fundamentos de sistemas computacionales</span>
+        <h1>De cero a tu<br><span class="accent">primera página web</span></h1>
+        <p>Un curso introductorio, práctico y paso a paso para personas principiantes. Aprende los fundamentos de los sistemas computacionales y crea tu primera página web con HTML, CSS y JavaScript.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="modulos/modulo1.html">Comenzar curso</a>
+          <a class="btn-outline" href="#modulos">Ver módulos</a>
+        </div>
+        <p class="muted small mt-4" style="margin-top:1.25rem;">Proyecto educativo · Aprendizaje práctico y paso a paso</p>
+      </div>
+    </section>
+
+    <section id="modulos" class="section-pad" style="background: var(--light);">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8">
+          <h2 class="text-3xl sm:text-4xl font-bold" style="color: var(--navy); margin-bottom: 0.75rem;">Ruta de aprendizaje</h2>
+          <p class="muted" style="max-width: 42rem; margin: 0 auto;">Tres módulos para avanzar desde el concepto de sistema hasta la creación de tu primera página web.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="module-card">
+            <div style="width:48px;height:48px;border-radius:12px;background:#eaf4ff;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;color:var(--primary);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.04 1.55V21a2 2 0 0 1-4 0v-.09a1.7 1.7 0 0 0-1.11-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1.04H3a2 2 0 0 1 0-4h.09A1.7 1.7 0 0 0 4.64 8.85a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 0 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9a1.7 1.7 0 0 0 1.55 1.04H21a2 2 0 0 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/></svg>
+            </div>
+            <p class="lesson-meta">Módulo 1</p>
+            <h3 style="margin:0 0 0.5rem; color:var(--navy); font-size:1.25rem;">¿Qué es un sistema?</h3>
+            <p class="muted" style="margin:0 0 1rem;">Comprende qué es un sistema, sus elementos, procesos y resultados con ejemplos cotidianos.</p>
+            <div data-progress-module="modulo1">
+              <div class="progress-container"><div class="progress-bar"></div></div>
+              <span class="progress-label small muted">0% completado</span>
+            </div>
+            <div style="margin-top:1rem;">
+              <a class="btn-outline" href="modulos/modulo1.html">Entrar al módulo</a>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <div style="width:48px;height:48px;border-radius:12px;background:#e6f8f8;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;color:var(--turquoise);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            </div>
+            <p class="lesson-meta" style="background:#e6f8f8;color:var(--turquoise);">Módulo 2</p>
+            <h3 style="margin:0 0 0.5rem; color:var(--navy); font-size:1.25rem;">Conociendo el desarrollo web</h3>
+            <p class="muted" style="margin:0 0 1rem;">Descubre qué es una página web y cómo HTML, CSS y JavaScript trabajan en conjunto.</p>
+            <div data-progress-module="modulo2">
+              <div class="progress-container"><div class="progress-bar"></div></div>
+              <span class="progress-label small muted">0% completado</span>
+            </div>
+            <div style="margin-top:1rem;">
+              <a class="btn-outline" href="modulos/modulo2.html">Entrar al módulo</a>
+            </div>
+          </article>
+
+          <article class="module-card">
+            <div style="width:48px;height:48px;border-radius:12px;background:#fff7d6;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;color:#b88600;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="lesson-meta" style="background:#fff7d6;color:#a16207;">Módulo 3</p>
+            <h3 style="margin:0 0 0.5rem; color:var(--navy); font-size:1.25rem;">Construye tu primera página web</h3>
+            <p class="muted" style="margin:0 0 1rem;">Aplica lo aprendido paso a paso para crear una página web sencilla con HTML, CSS y JS.</p>
+            <div data-progress-module="modulo3">
+              <div class="progress-container"><div class="progress-bar"></div></div>
+              <span class="progress-label small muted">0% completado</span>
+            </div>
+            <div style="margin-top:1rem;">
+              <a class="btn-outline" href="modulos/modulo3.html">Entrar al módulo</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-8" style="margin-top:2rem; background:#fff; border:1px solid #e6edf5; border-radius:0.75rem; padding:1.25rem;">
+          <div style="display:flex; justify-content:space-between; gap:1rem; align-items:center; flex-wrap:wrap; margin-bottom:0.75rem;">
+            <div>
+              <strong style="color:var(--navy);">Progreso general del curso</strong>
+              <p class="muted small mb-0" style="margin:0.25rem 0 0;">Tu avance se guarda en este navegador.</p>
+            </div>
+            <span class="small" style="font-weight:700; color:var(--primary);" data-overall-progress>0%</span>
+          </div>
+          <div class="progress-container" aria-label="Progreso general"><div class="progress-bar" data-overall-bar></div></div>
+          <button class="btn-outline" data-reset-progress style="margin-top:0.75rem;">Reiniciar progreso</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid-2" style="align-items:start;">
+          <div>
+            <h2 class="text-3xl font-bold mb-4" style="color:var(--navy);">Acerca del proyecto</h2>
+            <p class="muted mb-4">Este es un curso virtual para principiantes que enseña fundamentos de sistemas computacionales y desarrollo web mediante actividades paso a paso.</p>
+            <p class="muted mb-4"><strong style="color:var(--navy);">Objetivo:</strong> Comprender los fundamentos de los sistemas computacionales y aplicar lo aprendido mediante la creación de una página web sencilla.</p>
+            <div class="callout">
+              <strong>Integrantes:</strong> Osmar Treviño y Wendy García.<br>
+              <span class="small">Proyecto educativo · Aprendizaje práctico y paso a paso</span>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold mb-4" style="color:var(--navy);">¿Qué aprenderás?</h3>
+            <ul class="lesson-list">
+              <li>Explicar con tus propias palabras qué es un sistema.</li>
+              <li>Identificar elementos, procesos y resultados en ejemplos cotidianos.</li>
+              <li>Reconocer la estructura básica de una página web.</li>
+              <li>Distinguir la función de HTML, CSS y JavaScript.</li>
+              <li>Construir una página web sencilla siguiendo una guía.</li>
+              <li>Revisar tu trabajo con actividades y retroalimentación.</li>
+            </ul>
+            <p class="muted mt-4" style="margin-top:1rem;"><em>“Aprende, experimenta y construye tu conocimiento”</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="footer-text">Proyecto educativo · Fundamentos de sistemas computacionales · <span style="color:var(--navy); font-weight:600;">Osmar Treviño y Wendy García</span></p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

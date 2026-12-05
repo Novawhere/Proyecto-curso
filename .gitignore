@@ -1,0 +1,7 @@
+﻿# Plan de desarrollo (no publicar)
+plan_desarrollo_curso_web.md
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log

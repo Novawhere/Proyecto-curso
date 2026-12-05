@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 3 - Construye tu primera página web</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand" aria-label="Inicio">
+        <span>De cero a tu primera página web</span>
+      </a>
+      <button class="btn-nav toggle-nav" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav id="main-nav" class="nav-links" aria-label="Navegación principal">
+        <a href="../index.html">Inicio</a>
+        <a href="modulo1.html">Módulo 1</a>
+        <a href="modulo2.html">Módulo 2</a>
+        <a href="modulo3.html" class="active">Módulo 3</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero animate-fade-in" style="padding-bottom:2rem;">
+      <div class="max-w-5xl mx-auto px-4">
+        <span class="hero-badge" style="background:#fff7d6;color:#a16207;">Módulo 3</span>
+        <h1>Construye tu <span class="accent">primera página web</span></h1>
+        <p>Es hora de aplicar lo aprendido. Sigue esta guía paso a paso para crear una página web sencilla usando HTML, CSS y JavaScript.</p>
+        <div class="hero-actions">
+          <a class="btn-outline" href="modulo2.html">← Módulo 2</a>
+          <a class="btn-primary" href="#proyecto-final">Ir al proyecto final</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" style="background: var(--light);">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div style="display:flex; justify-content:space-between; gap:1rem; align-items:end; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <div>
+            <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Guía paso a paso</h2>
+            <p class="muted" style="margin:0;">Marca cada paso cuando lo completes.</p>
+          </div>
+          <div style="min-width:220px;" data-progress-module="modulo3">
+            <div class="progress-container" aria-label="Progreso del módulo 3"><div class="progress-bar"></div></div>
+            <span class="progress-label small muted">0% completado</span>
+          </div>
+        </div>
+
+        <article class="lesson-block" id="leccion1">
+          <span class="lesson-meta">Paso 1</span>
+          <h3>Prepara tu espacio de trabajo</h3>
+          <p class="muted">Crea una carpeta en tu computadora para tu proyecto. Dentro, crea tres archivos:</p>
+          <ul class="lesson-list">
+            <li><code class="inline">index.html</code> — la estructura de tu página</li>
+            <li><code class="inline">styles.css</code> — los estilos</li>
+            <li><code class="inline">script.js</code> — la interactividad</li>
+          </ul>
+          <p class="muted mt-4">Puedes usar cualquier editor de texto (como Bloc de notas, VS Code o Notepad++).</p>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion1">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion2">
+          <span class="lesson-meta">Paso 2</span>
+          <h3>Crea la estructura HTML</h3>
+          <p class="muted">Abre <code class="inline">index.html</code> y escribe la estructura básica:</p>
+          <pre class="code-block"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Mi primera página web&lt;/title&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;¡Hola! Soy [tu nombre]&lt;/h1&gt;
+  &lt;p&gt;Esta es mi primera página web.&lt;/p&gt;
+
+  &lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion2">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion3">
+          <span class="lesson-meta">Paso 3</span>
+          <h3>Agrega contenido</h3>
+          <p class="muted">Añade más elementos a tu página dentro del <code class="inline">&lt;body&gt;</code>:</p>
+          <ul class="lesson-list">
+            <li>Un subtítulo con <code class="inline">&lt;h2&gt;</code></li>
+            <li>Un párrafo con <code class="inline">&lt;p&gt;</code></li>
+            <li>Una lista con <code class="inline">&lt;ul&gt;</code> y <code class="inline">&lt;li&gt;</code></li>
+            <li>Una imagen con <code class="inline">&lt;img src="..." alt="..."&gt;</code></li>
+            <li>Un enlace con <code class="inline">&lt;a href="..."&gt;</code></li>
+          </ul>
+          <div class="callout mt-4">
+            <strong>Consejo:</strong> Usa imágenes libres de derechos o tus propias fotos. No olvides el atributo <code class="inline">alt</code> para describir la imagen.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion3">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion4">
+          <span class="lesson-meta">Paso 4</span>
+          <h3>Aplica estilos con CSS</h3>
+          <p class="muted">Abre <code class="inline">styles.css</code> y dale estilo a tu página. Puedes empezar con algo como esto:</p>
+          <pre class="code-block"><code>body {
+  font-family: Arial, sans-serif;
+  background-color: #f6faff;
+  color: #17243A;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #103B70;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}</code></pre>
+          <p class="muted mt-4">Experimenta cambiando colores, tamaños y espacios.</p>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion4">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion5">
+          <span class="lesson-meta">Paso 5</span>
+          <h3>Agrega una interacción con JavaScript</h3>
+          <p class="muted">Abre <code class="inline">script.js</code> y agrega una interacción simple. Por ejemplo, un botón que muestre un mensaje:</p>
+          <pre class="code-block"><code>// En tu HTML agrega:
+// &lt;button id="saludoBtn"&gt;Haz clic&lt;/button&gt;
+// &lt;p id="mensaje"&gt;&lt;/p&gt;
+
+const boton = document.getElementById('saludoBtn');
+const mensaje = document.getElementById('mensaje');
+
+boton.addEventListener('click', function () {
+  mensaje.textContent = '¡Gracias por visitar mi página!';
+});</code></pre>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion5">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion6">
+          <span class="lesson-meta">Paso 6</span>
+          <h3>Revisa tu resultado en el navegador</h3>
+          <p class="muted">Abre tu archivo <code class="inline">index.html</code> con doble clic (o arrástralo al navegador). Revisa que:</p>
+          <ul class="lesson-list">
+            <li>El título y los textos se ven correctamente.</li>
+            <li>La imagen aparece (y tiene texto alternativo).</li>
+            <li>Los estilos CSS se aplicaron.</li>
+            <li>El botón u interacción con JavaScript funciona.</li>
+          </ul>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion6">Marcar paso como completado</button>
+        </article>
+
+        <article class="lesson-block" id="leccion7">
+          <span class="lesson-meta">Paso 7</span>
+          <h3>Corrige detalles y completa tu proyecto</h3>
+          <p class="muted">Haz ajustes finales: corrige textos, mejora colores, verifica que todo funcione y que tu página se vea bien en el celular (puedes reducir el ancho de la ventana para probar).</p>
+          <p class="muted">¡Felicidades! Estás a punto de terminar tu primera página web.</p>
+          <button class="btn-primary mt-4" data-module="modulo3" data-complete-lesson="leccion7">Marcar paso como completado</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="proyecto-final" class="section-pad">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-8">
+          <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Proyecto final: tu primera página web</h2>
+          <p class="muted" style="margin:0; max-width:42rem; margin-left:auto; margin-right:auto;">Crea una página personal o temática sencilla. Usa esta lista para comprobar que cumples con todos los requisitos.</p>
+        </div>
+
+        <div class="grid-2" style="align-items:start;">
+          <div class="module-card">
+            <h3 style="margin-top:0; color:var(--navy);">Lista de verificación</h3>
+            <p class="muted small mb-4">Marca cada requisito cuando lo hayas completado. Se guarda en este navegador.</p>
+            <ul class="checklist">
+              <li><input type="checkbox" id="pf-titulo"><label for="pf-titulo">Tiene un título principal (<code class="inline">&lt;h1&gt;</code>)</label></li>
+              <li><input type="checkbox" id="pf-descripcion"><label for="pf-descripcion">Incluye una breve presentación o descripción</label></li>
+              <li><input type="checkbox" id="pf-seccion"><label for="pf-seccion">Tiene una sección de contenido (texto, lista o tarjetas)</label></li>
+              <li><input type="checkbox" id="pf-imagen"><label for="pf-imagen">Incluye al menos una imagen con texto alternativo</label></li>
+              <li><input type="checkbox" id="pf-css"><label for="pf-css">Usa estilos CSS propios</label></li>
+              <li><input type="checkbox" id="pf-js"><label for="pf-js">Incluye una interacción sencilla con JavaScript</label></li>
+              <li><input type="checkbox" id="pf-navegador"><label for="pf-navegador">Se revisó en el navegador y funciona correctamente</label></li>
+            </ul>
+            <div style="margin-top:1rem; display:flex; gap:.75rem; flex-wrap:wrap;">
+              <button class="btn-outline" data-reset-progress>Reiniciar progreso</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="callout mb-4" style="margin-bottom:1rem;">
+              <strong>Consejo:</strong> No busques que sea perfecto. Lo importante es que funcione, sea claro y muestre lo que aprendiste.
+            </div>
+            <div class="lesson-block">
+              <h3>¿Qué debe incluir tu página?</h3>
+              <ul class="lesson-list">
+                <li><strong>HTML:</strong> estructura con títulos, párrafos, imagen y secciones.</li>
+                <li><strong>CSS:</strong> colores, tipografía y espaciado para que se vea agradable.</li>
+                <li><strong>JavaScript:</strong> una acción simple (botón, mensaje, mostrar/ocultar algo).</li>
+              </ul>
+            </div>
+            <div class="lesson-block" style="background:#f0fdf8; border-color:#bbf7d0;">
+              <h3 style="color:#166534;">Cierre del curso</h3>
+              <p class="muted">Si llegaste hasta aquí, ya diste un gran paso: entendiste qué es un sistema, conociste las bases del desarrollo web y construiste tu primera página.</p>
+              <p class="muted" style="margin-bottom:0;"><strong>Aprende, experimenta y construye tu conocimiento.</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="modulo2.html" class="btn-outline">← Módulo 2</a>
+          <a href="../index.html" class="btn-primary" onclick="markCompleted('modulo3')">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="footer-text">Proyecto educativo · Fundamentos de sistemas computacionales · <span style="color:var(--navy); font-weight:600;">Osmar Treviño y Wendy García</span></p>
+    </div>
+  </footer>
+
+  <script src="../scripts.js"></script>
+</body>
+</html>

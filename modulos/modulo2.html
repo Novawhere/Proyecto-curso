@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 2 - Conociendo el desarrollo web</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand" aria-label="Inicio">
+        <span>De cero a tu primera página web</span>
+      </a>
+      <button class="btn-nav toggle-nav" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav id="main-nav" class="nav-links" aria-label="Navegación principal">
+        <a href="../index.html">Inicio</a>
+        <a href="modulo1.html">Módulo 1</a>
+        <a href="modulo2.html" class="active">Módulo 2</a>
+        <a href="modulo3.html">Módulo 3</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero animate-fade-in" style="padding-bottom:2rem;">
+      <div class="max-w-5xl mx-auto px-4">
+        <span class="hero-badge" style="background:#e6f8f8;color:var(--turquoise);">Módulo 2</span>
+        <h1>Conociendo el <span class="accent">desarrollo web</span></h1>
+        <p>Ahora que entiendes qué es un sistema, conoce las tecnologías principales que hacen posible una página web: HTML, CSS y JavaScript.</p>
+        <div class="hero-actions">
+          <a class="btn-outline" href="modulo1.html">← Módulo 1</a>
+          <a class="btn-primary" href="modulo3.html">Siguiente: Módulo 3 →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" style="background: var(--light);">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div style="display:flex; justify-content:space-between; gap:1rem; align-items:end; flex-wrap:wrap; margin-bottom:1.5rem;">
+          <div>
+            <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Lecciones del módulo</h2>
+            <p class="muted" style="margin:0;">Aprende cómo colaboran HTML, CSS y JavaScript.</p>
+          </div>
+          <div style="min-width:220px;" data-progress-module="modulo2">
+            <div class="progress-container" aria-label="Progreso del módulo 2"><div class="progress-bar"></div></div>
+            <span class="progress-label small muted">0% completado</span>
+          </div>
+        </div>
+
+        <article class="lesson-block" id="leccion1">
+          <span class="lesson-meta">Lección 1</span>
+          <h3>¿Qué es una página web?</h3>
+          <p class="muted">Una página web es un documento digital que se puede abrir en un navegador (como Chrome, Edge o Firefox). Puede mostrar texto, imágenes, enlaces, videos y botones.</p>
+          <p class="muted">Las páginas web forman parte de sitios web más grandes, pero también puedes crear una página sencilla por tu cuenta.</p>
+          <div class="callout mt-4">
+            <strong>Idea clave:</strong> Una página web es información organizada que un navegador sabe mostrar.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion1">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion2">
+          <span class="lesson-meta">Lección 2</span>
+          <h3>HTML: estructura y contenido</h3>
+          <p class="muted"><strong>HTML</strong> (HyperText Markup Language) define la estructura y el contenido de una página web. Con HTML indicas qué es un título, un párrafo, una imagen o un enlace.</p>
+          <p class="muted">Piensa en HTML como el <strong>esqueleto</strong> de la página.</p>
+          <pre class="code-block"><code>&lt;h1&gt;Hola, mundo&lt;/h1&gt;
+&lt;p&gt;Esta es mi primera página web.&lt;/p&gt;
+&lt;a href="https://ejemplo.com"&gt;Visitar sitio&lt;/a&gt;</code></pre>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion2">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion3">
+          <span class="lesson-meta">Lección 3</span>
+          <h3>CSS: apariencia y diseño</h3>
+          <p class="muted"><strong>CSS</strong> (Cascading Style Sheets) controla la apariencia: colores, tamaños, espacios, tipografías y distribución.</p>
+          <p class="muted">Piensa en CSS como la <strong>ropa y el estilo</strong> de la página.</p>
+          <pre class="code-block"><code>h1 {
+  color: #103B70;
+  font-size: 32px;
+}
+
+p {
+  color: #52627A;
+}</code></pre>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion3">Marcar lección como completada</button>
+        </article>
+
+        <article class="lesson-block" id="leccion4">
+          <span class="lesson-meta">Lección 4</span>
+          <h3>JavaScript: interacción y comportamiento</h3>
+          <p class="muted"><strong>JavaScript</strong> permite que la página responda a las acciones de la persona usuaria: clics, formularios, mensajes, cambios en pantalla y más.</p>
+          <p class="muted">Piensa en JavaScript como el <strong>sistema nervioso</strong> que hace que la página reaccione.</p>
+          <pre class="code-block"><code>const boton = document.querySelector('#miBoton');
+
+boton.addEventListener('click', function () {
+  alert('¡Hiciste clic!');
+});</code></pre>
+          <div class="callout mt-4">
+            <strong>Resumen:</strong> HTML estructura, CSS decora y JavaScript da interacción. Las tres trabajan en conjunto.
+          </div>
+          <button class="btn-primary mt-4" data-module="modulo2" data-complete-lesson="leccion4">Marcar lección como completada</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-8">
+          <h2 style="margin:0 0 .5rem; color:var(--navy); font-size:2rem;">Actividad interactiva</h2>
+          <p class="muted" style="margin:0;">Elige la tecnología correcta para cada situación.</p>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a1">
+          <h3 style="margin-top:0; color:var(--navy);">Ejercicio 1: ¿Qué tecnología usarías?</h3>
+          <p class="muted">Quieres agregar un título y un párrafo en tu página. ¿Qué usarías?</p>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a1', '¡Correcto! HTML se usa para crear la estructura y el contenido, como títulos y párrafos.')">HTML</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a1', 'CSS sirve para el estilo visual (colores, tamaños), no para crear el contenido.')">CSS</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a1', 'JavaScript sirve para interacción y comportamiento, no para definir la estructura básica.')">JavaScript</button>
+          <div id="fb-m2a1" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a2">
+          <h3 style="margin-top:0; color:var(--navy);">Ejercicio 2: Cambiar el color</h3>
+          <p class="muted">Quieres que el fondo de tu página sea azul claro y el texto más grande. ¿Qué usarías?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a2', 'HTML define el contenido, pero no es la herramienta principal para el diseño visual.')">HTML</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a2', '¡Correcto! CSS controla la apariencia: colores, tamaños, fuentes y espaciado.')">CSS</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a2', 'JavaScript podría cambiar estilos, pero lo más adecuado para diseño es CSS.')">JavaScript</button>
+          <div id="fb-m2a2" class="feedback hidden"></div>
+        </div>
+
+        <div class="activity-card" data-activity-id="m2-a3">
+          <h3 style="margin-top:0; color:var(--navy);">Ejercicio 3: Hacer clic en un botón</h3>
+          <p class="muted">Quieres que al hacer clic en un botón aparezca un mensaje. ¿Qué usarías?</p>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a3', 'HTML puede crear el botón, pero la acción al hacer clic se controla con JavaScript.')">HTML</button>
+          <button class="option" onclick="checkAnswer(this, false, 'fb-m2a3', 'CSS puede cambiar cómo se ve el botón, pero no su comportamiento.')">CSS</button>
+          <button class="option" onclick="checkAnswer(this, true, 'fb-m2a3', '¡Correcto! JavaScript permite responder a eventos como clics y mostrar mensajes.')">JavaScript</button>
+          <div id="fb-m2a3" class="feedback hidden"></div>
+        </div>
+
+        <div class="lesson-nav">
+          <a href="modulo1.html" class="btn-outline">← Módulo 1</a>
+          <a href="modulo3.html" class="btn-primary" onclick="markCompleted('modulo2')">Continuar al Módulo 3 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-4">
+      <p class="footer-text">Proyecto educativo · Fundamentos de sistemas computacionales · <span style="color:var(--navy); font-weight:600;">Osmar Treviño y Wendy García</span></p>
+    </div>
+  </footer>
+
+  <script src="../scripts.js"></script>
+</body>
+</html>
